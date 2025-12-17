@@ -1,0 +1,26 @@
+:root {
+  --content-width: 61.8%;
+  --content-min-width: 320px;
+  --content-max-width: 900px;
+  --content-padding: 2rem;
+
+  --color-page-bg: #080844;
+  --color-content-bg: #fAfAfA;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--color-page-bg);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+header, footer, main {
+  width: var(--content-width);
+  min-width: var(--content-min-width);
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+  padding: var(--content-padding);
+  background-color: var(--color-content-bg);
+}
